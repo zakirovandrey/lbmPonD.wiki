@@ -1,3 +1,0 @@
-to compile run make
-
-to run ./lbm

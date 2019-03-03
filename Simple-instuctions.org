@@ -14,11 +14,11 @@ To default scheme for *D1Q5*,*D1Q3* and *D3Q27* is the /non-fixed stencil over 4
 
 For fixed interpolation stencil over 3 points : comment line 451 and uncomment line 452 (file steps.cu):
 #+BEGIN_QUOTE
-//* //       newfh = propagate     <4>(make_ftype3(coord)-vi[i], i, uT,M4);//
+ //       newfh = propagate     <4>(make_ftype3(coord)-vi[i], i, uT,M4);//
 
 #+END_QUOTE
 #+BEGIN_QUOTE
-//*          newfh = propagate3(make_ftype3(coord)-vi[i],coord-make_int3(1,1,1), i, uT);//
+          newfh = propagate3(make_ftype3(coord)-vi[i],coord-make_int3(1,1,1), i, uT);//
 #+END_QUOTE
 
 

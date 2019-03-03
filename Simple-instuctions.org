@@ -1,8 +1,8 @@
-to compile run make
+to compile run *make*
 
-to run ./lbm
+to run *./lbm*
 
-To change simulation domain: file structs.cuh variables LsizeX, LsizeY, LsizeZ and brick
+To change simulation domain: file /structs.cuh/ variables LsizeX, LsizeY, LsizeZ and brick
 
 Initial conditions: function fill() in file init.cu
 

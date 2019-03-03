@@ -16,3 +16,5 @@ For fixed interpolation stencil over 3 points : comment line 451 and uncomment l
 //       newfh = propagate     <4>(make_ftype3(coord)-vi[i], i, uT,M4);
          newfh = propagate3(make_ftype3(coord)-vi[i],coord-make_int3(1,1,1), i, uT);
 
+To change tau : in file /*structs.cuh*/ line 98 sets dtau=1/tau
+
